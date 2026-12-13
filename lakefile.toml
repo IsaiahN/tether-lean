@@ -1,0 +1,17 @@
+name = "TetherLean"
+version = "0.1.0"
+defaultTargets = ["LeanReceipts"]
+
+[[lean_lib]]
+name = "LeanReceipts"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+git = "https://github.com/leanprover-community/mathlib4"
+
+[[require]]
+name = "FormalPapers"
+rev = "v4.36.0"
+git = "https://github.com/google-deepmind/formal-papers"
