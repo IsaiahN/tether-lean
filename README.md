@@ -4,7 +4,11 @@ The kernel-checked development of the Tether's core, with the canonical figures 
 
 ## What the Tether is
 
-The Tether is a recursive, domain-agnostic metatheory that functions as a barrier theorem: it includes and excludes categorically at every level, so it narrows the shape of an answer without needing the answer in advance. It is built from six terms in two kinds, three states (space, time, energy) and three structures (spectrum, gradient, network), which compose in lockstep, never within a kind. Composition is recursive and lossy, the level decides what is irreducible, and there is no top and no bottom. What settles a question is the ground, not agreement among frames.
+The Tether architecture, stated in the figures' own words (the figures are the authority):
+
+> "They are the compact statement of a recursive, domain-agnostic, self-consistent metatheory that functions as a barrier theorem and applies to all known systems and entities on every level (stratum)."
+
+In plainer terms: the Tether is a recursive, domain-agnostic metatheory that functions as a barrier theorem: it includes and excludes categorically at every level, so it narrows the shape of an answer without needing the answer in advance. It is built from six terms in two kinds, three states (space, time, energy) and three structures (spectrum, gradient, network), which compose in lockstep, never within a kind. Composition is recursive and lossy, the level decides what is irreducible, and there is no top and no bottom. What settles a question is the ground, not agreement among frames.
 
 The figures are the authority. They outrank the code, the rulings and the docs, and where a summary and a figure disagree, the figure wins.
 
