@@ -25,12 +25,22 @@ LeanReceipts/   the Lean sources
   Habitat.lean          the habitat, enumerated never composed
   Readings.lean          the six readings, Fig 14's order
   Interpretation.lean    the two kinds of "same"
+  CorridorBridge, RoundTrip, RouteDiff, FoldIns, NegActionsFace, CryptomaniaChain, SeamDonTag*
+                         the later lane's modules
   *Probe.lean            the probes beside the semantic modules
-  RoleSeparation, CompositionRow, ReachFalls, ReachFallsChain, DB2Remainders
-                         vendored dependencies of the semantic modules
+  (the rest)             the vendored dependencies of the above, pulled in so the
+                         import closure is complete
 scripts/        the axiom-print companions (PrintAx*.lean)
 figures/        the canonical SVG figures and their PNG renders
 ```
+
+## The related repositories
+
+- [**tether**](https://github.com/IsaiahN/tether): the framework's home. The figures, the docs and the architecture the whole line rests on. Its figures are the authority this repository answers to.
+- [**PvNP-Lean**](https://github.com/IsaiahN/PvNP-Lean): the record. Where the Tether is applied, the corridor is measured, and every claim is either kernel-paid or priced with its falsifier named. The ledger and the published papers live there.
+- [**tether-lean**](https://github.com/IsaiahN/tether-lean): this repository. The kernel-checked core of the framework itself, kept apart from any application, so that a theorem about the Tether is never confused with a theorem about something built on it.
+
+The connection is one-way by design: the corridor (PvNP-Lean) runs *on* the Tether, and a theorem about an application is not a theorem about the framework, so this repository borrows nothing from the record's receipts.
 
 ## How to build
 
