@@ -35,4 +35,4 @@ this probe is a landing failure.
 #print axioms Tether.debit_buys_no_passage
 #print axioms Tether.debit_does_not_block_reach
 #print axioms Tether.rt_entry_persists
-#print axioms Tether.capstone_row
+#print axioms Tether.nonvacuity_capstone_row

@@ -79,7 +79,7 @@ THE PRE-REGISTRATION (C2, frozen before the build):
   `replacement_refreshes` (the only refresh is replacement),
   `debit_not_summed` (the no-summing face, mint_bits_only's pattern),
   `debit_buys_no_passage`, `debited_generator_carries`.
-- [G4] planned theorem: `capstone_row` (the gap strictly positive at the
+- [G4] planned theorem: `nonvacuity_capstone_row` (the gap strictly positive at the
   built witness, a generator crossing, and an instance refused,
   SIMULTANEOUSLY inhabited).
 - DB-RT1 (the modeling decision, named and reversible): the concrete side
@@ -494,7 +494,7 @@ theorem rt_entry_persists (r : Record) (e e' : Entry) {Sigma : Type}
 /-- THE NON-VACUITY CAPSTONE (G4), all inhabited SIMULTANEOUSLY on the
 built data: the gap strictly positive on an instance (x = 1 loses its low
 bit), a generator crossing up, and an instance refused at the membrane. -/
-theorem capstone_row :
+theorem nonvacuity_capstone_row :
     0 < RT PrecisionTrip 1
       ∧ crossUp Cargo.generator = some Cargo.generator
       ∧ crossUp Cargo.instance = none :=
@@ -529,6 +529,6 @@ cleaner; no sorryAx; no new Classical.choice) -/
 #print axioms debit_buys_no_passage
 #print axioms debit_does_not_block_reach
 #print axioms rt_entry_persists
-#print axioms capstone_row
+#print axioms nonvacuity_capstone_row
 
 end Tether
