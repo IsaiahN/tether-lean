@@ -97,4 +97,4 @@ Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The sem
 
 ## The boundary
 
-The certified part of this repository is the **structure**. The readings are graded readings with falsifiers. No claim about P versus NP appears anywhere: P versus NP is open, and the kernel is the arbiter.
+The certified part of this repository is the **structure**, and it is complete in the figures' own sense: no system functions without the six, none is built from the others, and everything else is a composition across the two kinds (Fig 13). The readings are graded readings with falsifiers, and the semantic layer's conventions are the author's decisions, recorded and fixed. What the kernel checks is that the statements follow from the definitions; what settles whether the definitions are the right ones is the ground, and the ground does not update.
