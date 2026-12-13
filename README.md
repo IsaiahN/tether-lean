@@ -1,6 +1,6 @@
 # tether-lean
 
-The kernel-checked development of the Tether's core, with the canonical figures beside it, in one repository a stranger can check.
+The kernel-checked development of the Tether's core, with the canonical figures beside it, in one repository a third party can check.
 
 ## What the Tether is
 
@@ -38,6 +38,8 @@ figures/        the canonical SVG figures and their PNG renders
 
 - [**tether**](https://github.com/IsaiahN/tether): the framework's home. The figures, the docs and the architecture the whole line rests on. Its figures are the authority this repository answers to.
 - [**PvNP-Lean**](https://github.com/IsaiahN/PvNP-Lean): the record. Where the Tether is applied, the corridor is measured, and every claim is either kernel-paid or priced with its falsifier named. The ledger and the published papers live there.
+- [**watson-gpt**](https://github.com/IsaiahN/watson-gpt): WATSON, the engine that applies the framework. It settles questions with the Tether figures first and the world second, and it is the working face of the loop this repository formalizes.
+- [**pathfinder**](https://github.com/IsaiahN/pathfinder): the human-validation benchmark for the metatheory. It ran WATSON across a large question set with a human-verification layer, which is how the framework's readings get tested at scale rather than one at a time.
 - [**tether-lean**](https://github.com/IsaiahN/tether-lean): this repository. The kernel-checked core of the framework itself, kept apart from any application, so that a theorem about the Tether is never confused with a theorem about something built on it.
 
 The connection is one-way by design: the corridor (PvNP-Lean) runs *on* the Tether, and a theorem about an application is not a theorem about the framework, so this repository borrows nothing from the record's receipts.
