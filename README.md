@@ -75,7 +75,7 @@ Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The sem
 
 ## The papers
 
-- **This development:** *The Tether at the Kernel's Standard: The Certified Core, the Priced Layers, and the Readings Between*, v2: [10.5281/zenodo.25139222](https://doi.org/10.5281/zenodo.25139222)
+- **This development:** *Every System, Every Level: The Tether's Barrier Theorem, Kernel-Verified*, v4: [10.5281/zenodo.25161632](https://doi.org/10.5281/zenodo.25161632)
 - **The corridor's technical lineage:** [10.5281/zenodo.25021289](https://doi.org/10.5281/zenodo.25021289)
 - **The programme synthesis:** [10.5281/zenodo.25088894](https://doi.org/10.5281/zenodo.25088894)
 - **The Puncture Clause:** [10.5281/zenodo.25106953](https://doi.org/10.5281/zenodo.25106953)
