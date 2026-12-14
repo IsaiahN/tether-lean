@@ -34,59 +34,6 @@ lake env lean scripts/PrintAxAnchorGround.lean   # expect [propext, Quot.sound] 
 
 Success looks like `Build completed successfully`, and an axiom print naming nothing beyond the standard trio.
 
-## The goals
-
-1. **Put the framework's structural laws in a kernel.** The grammar, the bonds, the closure with idempotence, the append-only record, the per-slot residual, the refusing ground, and the promote gate. A metatheory cannot validate itself; the kernel is the outside.
-2. **Ship the figures with the code.** A reader should be able to check a theorem against the figure it formalizes in the same repository.
-3. **Keep the readings out.** The five-worlds profile, the decay chain and the one-way-function thesis are readings with grades and falsifiers. They are not certified here, and this repository does not claim them.
-
-## The layout
-
-```
-LeanReceipts/   the Lean sources
-  TetherCore.lean        the grammar, the bonds, the closure, the record, the residual
-  AnchorGround.lean      the ground's refusal
-  PromoteGate.lean       the gate, with the bypass-failure theorem
-  Seats.lean             the four roles as typed positions
-  Habitat.lean          the habitat, enumerated never composed
-  Readings.lean          the six readings, [Fig 14](#fig14)'s order
-  Interpretation.lean    the two kinds of "same"
-  CorridorBridge, RoundTrip, RouteDiff, FoldIns, NegActionsFace, CryptomaniaChain, SeamDonTag*
-                         the later lane's modules
-  *Probe.lean            the probes beside the semantic modules
-  (the rest)             the vendored dependencies of the above, pulled in so the
-                         import closure is complete
-scripts/        the axiom-print companions (PrintAx*.lean)
-figures/        the canonical SVG figures and their PNG renders
-```
-
-## What is verified
-
-| module | what it certifies |
-| --- | --- |
-| `TetherCore` | the two-kind grammar (lockstep definitional by construction), the seven bonds plus negation, the closure with idempotence, the append-only transition, the per-slot residual |
-| `AnchorGround` | the ground's refusal |
-| `PromoteGate` | the promote gate, and the bypass-failure theorem proved rather than asserted |
-| `Seats` | the four roles as typed positions, with their exact absences |
-| `Habitat` | the habitat as an inductive enumeration, never composed |
-| `Readings` | the six readings in [Fig 14](#fig14)'s exact order, and the no-seventh rule |
-| `Interpretation` | the two kinds of "same", distinguished in both directions |
-| the probes | `SeatsProbe`, `HabitatProbe`, `InterpretationProbe`, the checks beside the semantic modules |
-| the later lane | `CorridorBridge`, `FoldIns`, `RoundTrip`, `RouteDiff`, `NegActionsFace`, `CryptomaniaChain`, `SeamDonTagM1` to `M3` |
-| the closure | the ten vendored corridor modules the above consume |
-
-Each module's axiom profile is printed by its `PrintAx` companion in `scripts/`; the published profiles are at the standard norm or leaner.
-
-## The related repositories
-
-- [**tether**](https://github.com/IsaiahN/tether): the framework's home. The figures, the docs and the architecture the whole line rests on. Its figures are the authority this repository answers to.
-- [**PvNP-Lean**](https://github.com/IsaiahN/PvNP-Lean): the record. Where the Tether is applied, the corridor is measured, and every claim is either kernel-paid or priced with its falsifier named. The ledger and the published papers live there.
-- [**watson-gpt**](https://github.com/IsaiahN/watson-gpt): WATSON, the engine that applies the framework. It settles questions with the Tether figures first and the world second, and it is the working face of the loop this repository formalizes.
-- [**pathfinder**](https://github.com/IsaiahN/pathfinder): the human-validation benchmark for the metatheory. It ran WATSON across a large question set with a human-verification layer, which is how the framework's readings get tested at scale rather than one at a time.
-- [**tether-lean**](https://github.com/IsaiahN/tether-lean): this repository. The kernel-checked core of the framework itself, kept apart from any application, so that a theorem about the Tether is never confused with a theorem about something built on it.
-
-The connection is one-way by design: the corridor (PvNP-Lean) runs *on* the Tether, and a theorem about an application is not a theorem about the framework, so this repository borrows nothing from the record's receipts.
-
 ## Notes on the build
 
 The toolchain is pinned in `lean-toolchain` (`leanprover/lean4:v4.36.0`) and the dependencies in `lake-manifest.json`.
@@ -110,6 +57,43 @@ The barrel is also what caught the one collision no single module could see: `In
 
 Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The semantic modules (`Seats`, `Habitat`, `PromoteGate`, `Readings`) also consume the vendored corridor modules, which is why those five are included here verbatim.
 
+## What is verified
+
+| module | what it certifies |
+| --- | --- |
+| `TetherCore` | the two-kind grammar (lockstep definitional by construction), the seven bonds plus negation, the closure with idempotence, the append-only transition, the per-slot residual |
+| `AnchorGround` | the ground's refusal |
+| `PromoteGate` | the promote gate, and the bypass-failure theorem proved rather than asserted |
+| `Seats` | the four roles as typed positions, with their exact absences |
+| `Habitat` | the habitat as an inductive enumeration, never composed |
+| `Readings` | the six readings in [Fig 14](#fig14)'s exact order, and the no-seventh rule |
+| `Interpretation` | the two kinds of "same", distinguished in both directions |
+| the probes | `SeatsProbe`, `HabitatProbe`, `InterpretationProbe`, the checks beside the semantic modules |
+| the later lane | `CorridorBridge`, `FoldIns`, `RoundTrip`, `RouteDiff`, `NegActionsFace`, `CryptomaniaChain`, `SeamDonTagM1` to `M3` |
+| the closure | the ten vendored corridor modules the above consume |
+
+Each module's axiom profile is printed by its `PrintAx` companion in `scripts/`; the published profiles are at the standard norm or leaner.
+
+## The layout
+
+```
+LeanReceipts/   the Lean sources
+  TetherCore.lean        the grammar, the bonds, the closure, the record, the residual
+  AnchorGround.lean      the ground's refusal
+  PromoteGate.lean       the gate, with the bypass-failure theorem
+  Seats.lean             the four roles as typed positions
+  Habitat.lean          the habitat, enumerated never composed
+  Readings.lean          the six readings, [Fig 14](#fig14)'s order
+  Interpretation.lean    the two kinds of "same"
+  CorridorBridge, RoundTrip, RouteDiff, FoldIns, NegActionsFace, CryptomaniaChain, SeamDonTag*
+                         the later lane's modules
+  *Probe.lean            the probes beside the semantic modules
+  (the rest)             the vendored dependencies of the above, pulled in so the
+                         import closure is complete
+scripts/        the axiom-print companions (PrintAx*.lean)
+figures/        the canonical SVG figures and their PNG renders
+```
+
 ## The figures
 
 `figures/` holds the canonical SVG set (Figures 1 to 14 plus the Operators and Symbols tables) and the PNG renders. Read the figures as one set applied at once, not as independent tips: where two figures seem to strain, re-census the actors, the currency and the anchor before changing the reading. Cite a figure as `Fig N`. See `figures/README.md` for the full usage rules, and the canonical text at [the tether repository's figures page](https://github.com/IsaiahN/tether/blob/general-agent/figures/README.md).
@@ -132,6 +116,12 @@ Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The sem
 - <a name="figsym"></a>**Symbols Table** - Symbols and Definitions - [PNG](figures/Figure%20-%20Symbols%20Table.png) | [SVG](figures/Figure%20-%20Symbols%20Table.svg)
 
 
+## The goals
+
+1. **Put the framework's structural laws in a kernel.** The grammar, the bonds, the closure with idempotence, the append-only record, the per-slot residual, the refusing ground, and the promote gate. A metatheory cannot validate itself; the kernel is the outside.
+2. **Ship the figures with the code.** A reader should be able to check a theorem against the figure it formalizes in the same repository.
+3. **Keep the readings out.** The five-worlds profile, the decay chain and the one-way-function thesis are readings with grades and falsifiers. They are not certified here, and this repository does not claim them.
+
 ## The papers
 
 - **This development:** *Every System, Every Level: The Tether's Barrier Theorem, Kernel-Verified*, v7: [10.5281/zenodo.25165171](https://doi.org/10.5281/zenodo.25165171) (the all-versions DOI [10.5281/zenodo.25133146](https://doi.org/10.5281/zenodo.25133146) resolves to the newest)
@@ -139,6 +129,16 @@ Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The sem
 - **The programme synthesis:** [10.5281/zenodo.25088894](https://doi.org/10.5281/zenodo.25088894)
 - **The Puncture Clause:** [10.5281/zenodo.25106953](https://doi.org/10.5281/zenodo.25106953)
 - **The record:** [github.com/IsaiahN/PvNP-Lean](https://github.com/IsaiahN/PvNP-Lean)
+
+## The related repositories
+
+- [**tether**](https://github.com/IsaiahN/tether): the framework's home. The figures, the docs and the architecture the whole line rests on. Its figures are the authority this repository answers to.
+- [**PvNP-Lean**](https://github.com/IsaiahN/PvNP-Lean): the record. Where the Tether is applied, the corridor is measured, and every claim is either kernel-paid or priced with its falsifier named. The ledger and the published papers live there.
+- [**watson-gpt**](https://github.com/IsaiahN/watson-gpt): WATSON, the engine that applies the framework. It settles questions with the Tether figures first and the world second, and it is the working face of the loop this repository formalizes.
+- [**pathfinder**](https://github.com/IsaiahN/pathfinder): the human-validation benchmark for the metatheory. It ran WATSON across a large question set with a human-verification layer, which is how the framework's readings get tested at scale rather than one at a time.
+- [**tether-lean**](https://github.com/IsaiahN/tether-lean): this repository. The kernel-checked core of the framework itself, kept apart from any application, so that a theorem about the Tether is never confused with a theorem about something built on it.
+
+The connection is one-way by design: the corridor (PvNP-Lean) runs *on* the Tether, and a theorem about an application is not a theorem about the framework, so this repository borrows nothing from the record's receipts.
 
 ## The writing
 
