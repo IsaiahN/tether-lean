@@ -23,6 +23,8 @@ The figures are the authority. They outrank the code, the rulings and the docs, 
 
 A Lean 4 development of the Tether's structural core, with the canonical figures beside it: **32 Lean sources, 14,329 lines**. The full barrel build passes (`lake build`, 10,034 jobs, exit 0); every audited theorem prints at the standard axiom norm or leaner; there is no `sorryAx`.
 
+**Why this is checkable:** the sources are public, the barrel that loads them all into one environment builds, and every theorem prints its own axiom profile. Nothing here asks you to trust a summary.
+
 ```
 lake exe cache get
 lake build
@@ -149,3 +151,5 @@ The connection is one-way by design: the corridor (PvNP-Lean) runs *on* the Teth
 ## The boundary
 
 The certified part of this repository is the **structure**, and it is complete in the figures' own sense: no system functions without the six, none is built from the others, and everything else is a composition across the two kinds ([Fig 13](#fig13)). The readings are graded readings with falsifiers, and the semantic layer's conventions are the author's decisions, recorded and fixed. What the kernel checks is that the statements follow from the definitions; what settles whether the definitions are the right ones is the ground, and the ground does not update.
+
+**To dispute it:** open an [issue](https://github.com/IsaiahN/tether-lean/issues). A counterexample is the most useful thing anyone can send, and this repository is built to receive one.
