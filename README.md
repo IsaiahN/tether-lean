@@ -11,6 +11,18 @@ In plainer terms: the Tether is a recursive, domain-agnostic, self-consistent me
 
 The figures are the authority. They outrank the code, the rulings and the docs, and where a summary and a figure disagree, the figure wins.
 
+## What is here, and the quickstart
+
+A Lean 4 development of the Tether's structural core, with the canonical figures beside it: **32 Lean sources, 14,329 lines**. The full barrel build passes (`lake build`, 10,034 jobs, exit 0); every audited theorem prints at the standard axiom norm or leaner; there is no `sorryAx`.
+
+```
+lake exe cache get
+lake build
+lake env lean scripts/PrintAxAnchorGround.lean   # expect [propext, Quot.sound] or leaner
+```
+
+Success looks like `Build completed successfully`, and an axiom print naming nothing beyond the standard trio.
+
 ## The goals
 
 1. **Put the framework's structural laws in a kernel.** The grammar, the bonds, the closure with idempotence, the append-only record, the per-slot residual, the refusing ground, and the promote gate. A metatheory cannot validate itself; the kernel is the outside.
@@ -37,6 +49,23 @@ scripts/        the axiom-print companions (PrintAx*.lean)
 figures/        the canonical SVG figures and their PNG renders
 ```
 
+## What is verified
+
+| module | what it certifies |
+| --- | --- |
+| `TetherCore` | the two-kind grammar (lockstep definitional by construction), the seven bonds plus negation, the closure with idempotence, the append-only transition, the per-slot residual |
+| `AnchorGround` | the ground's refusal |
+| `PromoteGate` | the promote gate, and the bypass-failure theorem proved rather than asserted |
+| `Seats` | the four roles as typed positions, with their exact absences |
+| `Habitat` | the habitat as an inductive enumeration, never composed |
+| `Readings` | the six readings in Fig 14's exact order, and the no-seventh rule |
+| `Interpretation` | the two kinds of "same", distinguished in both directions |
+| the probes | `SeatsProbe`, `HabitatProbe`, `InterpretationProbe`, the checks beside the semantic modules |
+| the later lane | `CorridorBridge`, `FoldIns`, `RoundTrip`, `RouteDiff`, `NegActionsFace`, `CryptomaniaChain`, `SeamDonTagM1` to `M3` |
+| the closure | the ten vendored corridor modules the above consume |
+
+Each module's axiom profile is printed by its `PrintAx` companion in `scripts/`; the published profiles are at the standard norm or leaner.
+
 ## The related repositories
 
 - [**tether**](https://github.com/IsaiahN/tether): the framework's home. The figures, the docs and the architecture the whole line rests on. Its figures are the authority this repository answers to.
@@ -47,7 +76,7 @@ figures/        the canonical SVG figures and their PNG renders
 
 The connection is one-way by design: the corridor (PvNP-Lean) runs *on* the Tether, and a theorem about an application is not a theorem about the framework, so this repository borrows nothing from the record's receipts.
 
-## How to build
+## Notes on the build
 
 The toolchain is pinned in `lean-toolchain` (`leanprover/lean4:v4.36.0`) and the dependencies in `lake-manifest.json`.
 
@@ -64,7 +93,9 @@ lake env lean scripts/PrintAxPromoteGate.lean
 lake env lean scripts/PrintAxReadings.lean
 ```
 
-Every audited theorem prints `[propext, Quot.sound]` or leaner, or the standard trio where the substrate needs it. No `sorryAx`.
+Every audited theorem prints `[propext, Quot.sound]` or leaner, or the standard trio where the substrate needs it: `propext`, `Classical.choice`, `Quot.sound`. No `sorryAx`.
+
+The barrel is also what caught the one collision no single module could see: `Interpretation` and `RoundTrip` both declared `Tether.capstone_row` (one name, two referents), fixed by renaming `RoundTrip`'s to `Tether.nonvacuity_capstone_row` per its own docstring. Each module built clean alone; only loading both into one environment surfaced it.
 
 Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The semantic modules (`Seats`, `Habitat`, `PromoteGate`, `Readings`) also consume the vendored corridor modules, which is why those five are included here verbatim.
 
@@ -74,7 +105,7 @@ Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The sem
 
 ## The papers
 
-- **This development:** *Every System, Every Level: The Tether's Barrier Theorem, Kernel-Verified*, v4: [10.5281/zenodo.25161632](https://doi.org/10.5281/zenodo.25161632)
+- **This development:** *Every System, Every Level: The Tether's Barrier Theorem, Kernel-Verified*, v7: [10.5281/zenodo.25165171](https://doi.org/10.5281/zenodo.25165171) (the all-versions DOI [10.5281/zenodo.25133146](https://doi.org/10.5281/zenodo.25133146) resolves to the newest)
 - **The corridor's technical lineage:** [10.5281/zenodo.25021289](https://doi.org/10.5281/zenodo.25021289)
 - **The programme synthesis:** [10.5281/zenodo.25088894](https://doi.org/10.5281/zenodo.25088894)
 - **The Puncture Clause:** [10.5281/zenodo.25106953](https://doi.org/10.5281/zenodo.25106953)
