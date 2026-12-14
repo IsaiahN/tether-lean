@@ -9,7 +9,7 @@
 **The Tether is a recursive, domain-agnostic, self-consistent description of how a system works.**
 It is **not a Theory of Everything** and *does not claim to be one: it cannot prove everything, and it cannot validate itself.*
 
-That last point is not a limitation the framework adds: it is Gödel's, and it applies to any metatheory strong enough to describe its own reasoning. The best such a theory can be is *self-consistent*, and self-consistency is what this one claims, checked against a kernel rather than asserted. It's actually [this limitation that breaks infinite regress, and is the engine of composition that makes this possible](https://adventuresinml.substack.com/p/how-intelligence-actually-works).
+That last point is not a limitation the framework adds: it is Gödel's, and it applies to any metatheory strong enough to describe its own reasoning. The best such a theory can be is *self-consistent*, and self-consistency is what this one claims, checked against a kernel rather than asserted. It's actually this limitation that [breaks infinite regress](https://adventuresinml.substack.com/p/how-intelligence-actually-works), and is the engine of composition that makes this possible.
 
 **What it does claim is more useful**: it explains how systems work, what can and cannot be done inside one, and how the actors in a system act and interact in order for the system to remain a stable one. 
 It's domain-agnostic nature is what makes it portable to any domain. You apply it like a template/seed, and it takes the shape of the problem space, the way a grammar takes the shape of a language without being any sentence in it.
