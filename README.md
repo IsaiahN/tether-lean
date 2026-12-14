@@ -32,18 +32,11 @@ lake build
 lake env lean scripts/PrintAxAnchorGround.lean   # expect [propext, Quot.sound] or leaner
 ```
 
-Success looks like `Build completed successfully`, and an axiom print naming nothing beyond the standard trio.
+Success looks like `Build completed successfully`, and an axiom print naming nothing beyond the standard trio. "Audited" below means printed by the module's `PrintAx` companion.
 
 ## Notes on the build
 
-The toolchain is pinned in `lean-toolchain` (`leanprover/lean4:v4.36.0`) and the dependencies in `lake-manifest.json`.
-
-```
-lake exe cache get
-lake build
-```
-
-Then check the axiom profiles:
+The toolchain is pinned in `lean-toolchain` (`leanprover/lean4:v4.36.0`) and the dependencies in `lake-manifest.json`. The axiom profiles are printed by the `PrintAx` companions:
 
 ```
 lake env lean scripts/PrintAxAnchorGround.lean
@@ -55,22 +48,24 @@ Every audited theorem prints `[propext, Quot.sound]` or leaner, or the standard 
 
 The barrel is also what caught the one collision no single module could see: `Interpretation` and `RoundTrip` both declared `Tether.capstone_row` (one name, two referents), fixed by renaming `RoundTrip`'s to `Tether.nonvacuity_capstone_row` per its own docstring. Each module built clean alone; only loading both into one environment surfaced it.
 
-Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The semantic modules (`Seats`, `Habitat`, `PromoteGate`, `Readings`) also consume the vendored corridor modules, which is why those five are included here verbatim.
+Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The semantic modules (`Seats`, `Habitat`, `PromoteGate`, `Readings`) also consume vendored corridor modules, which is why those sources are included here verbatim.
 
 ## What is verified
 
-| module | what it certifies |
-| --- | --- |
-| `TetherCore` | the two-kind grammar (lockstep definitional by construction), the seven bonds plus negation, the closure with idempotence, the append-only transition, the per-slot residual |
-| `AnchorGround` | the ground's refusal |
-| `PromoteGate` | the promote gate, and the bypass-failure theorem proved rather than asserted |
-| `Seats` | the four roles as typed positions, with their exact absences |
-| `Habitat` | the habitat as an inductive enumeration, never composed |
-| `Readings` | the six readings in [Fig 14](#fig14)'s exact order, and the no-seventh rule |
-| `Interpretation` | the two kinds of "same", distinguished in both directions |
-| the probes | `SeatsProbe`, `HabitatProbe`, `InterpretationProbe`, the checks beside the semantic modules |
-| the later lane | `CorridorBridge`, `FoldIns`, `RoundTrip`, `RouteDiff`, `NegActionsFace`, `CryptomaniaChain`, `SeamDonTagM1` to `M3` |
-| the closure | the ten vendored corridor modules the above consume |
+| module | what it certifies | figure |
+| --- | --- | --- |
+| `TetherCore` | the two-kind grammar (lockstep definitional by construction), the seven bonds plus negation, the closure with idempotence, the append-only transition, the per-slot residual | 13 |
+| `AnchorGround` | the ground's refusal | 10 |
+| `PromoteGate` | the promote gate, and the bypass-failure theorem proved rather than asserted | 6, 8 |
+| `Seats` | the four roles as typed positions, with their exact absences | 10 |
+| `Habitat` | the habitat as an inductive enumeration, never composed | 11 |
+| `Readings` | the six readings in [Fig 14](#fig14)'s exact order, and the no-seventh rule | 14 |
+| `Interpretation` | the two kinds of "same", distinguished in both directions | 12, 14 |
+| the probes | `SeatsProbe`, `HabitatProbe`, `InterpretationProbe`, `FoldInsProbe`, `RoundTripProbe`, `RouteDiffProbe` | - |
+| the later lane | `CorridorBridge`, `FoldIns`, `RoundTrip`, `RouteDiff`, `NegActionsFace`, `CryptomaniaChain`, `SeamDonTagM1` to `M3` | - |
+| the closure | the ten vendored corridor modules the above consume | - |
+
+The figure column maps each module to the figure it formalizes, and the numbers link to their bullets below. There is no per-row axiom column on purpose: the audited profiles are printed at build time by the `PrintAx` companions rather than stored in the sources, and every published profile is at the standard norm or leaner.
 
 Each module's axiom profile is printed by its `PrintAx` companion in `scripts/`; the published profiles are at the standard norm or leaner.
 
