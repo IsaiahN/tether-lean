@@ -19,7 +19,7 @@ And it is **generative**, not only descriptive. Applied recursively, it produces
 
 The figures are the authority. They outrank the code, the rulings and the docs, and where a summary and a figure disagree, the figure wins.
 
-## What is here, and the quickstart
+## Quickstart
 
 A Lean 4 development of the Tether's structural core, with the canonical figures beside it: **32 Lean sources, 14,329 lines**. The full barrel build passes (`lake build`, 10,034 jobs, exit 0); every audited theorem prints at the standard axiom norm or leaner; there is no `sorryAx`.
 
