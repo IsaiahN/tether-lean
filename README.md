@@ -14,7 +14,7 @@ That last point is not a limitation the framework adds: it is Gödel's, and it a
 **What it does claim is more useful**: it explains how systems work, what can and cannot be done inside one, and how the actors in a system act and interact in order for the system to remain a stable one. 
 It's domain-agnostic nature is what makes it portable to any domain. You apply it like a template/seed, and it takes the shape of the problem space, the way a grammar takes the shape of a language without being any sentence in it.
 
-And it is **generative**, not only descriptive. Applied recursively, it produces the shape of an answer at one level, and that shape becomes an operand at the next: a composition settles into an atom for whatever composes over it (Fig 12), and the mint admits a new term only when its description length pays (Fig 5). That is why it is a generator rather than a taxonomy. The composer is the part no library can replace: if a library alone could hold the answers, there would be no minting and no invention (see [The Recursive Self-Improvement Trap](https://adventuresinml.substack.com/p/the-recursive-self-improvement-trap)). Applied with expertise, the recursion cuts a problem down to the shape of an answer, and past the union horizon the shape becomes indiscernible from the answer itself (see [How Intelligence Actually Works](https://adventuresinml.substack.com/p/how-intelligence-actually-works)). What it generates is structure, never content: the material at each level comes from the person applying it, and the content result is theirs, not the framework's.
+And it is **generative**, not only descriptive. Applied recursively, it produces the shape of an answer at one level, and that shape becomes an operand at the next: a composition settles into an atom for whatever composes over it ([Fig 12](#fig12)), and the mint admits a new term only when its description length pays ([Fig 5](#fig5)). That is why it is a generator rather than a taxonomy. The composer is the part no library can replace: if a library alone could hold the answers, there would be no minting and no invention (see [The Recursive Self-Improvement Trap](https://adventuresinml.substack.com/p/the-recursive-self-improvement-trap)). Applied with expertise, the recursion cuts a problem down to the shape of an answer, and past the union horizon the shape becomes indiscernible from the answer itself (see [How Intelligence Actually Works](https://adventuresinml.substack.com/p/how-intelligence-actually-works)). What it generates is structure, never content: the material at each level comes from the person applying it, and the content result is theirs, not the framework's.
 
 The kernel-checked development of the Tether's core, with the canonical figures beside it, in one repository a third party can check.
 
@@ -49,7 +49,7 @@ LeanReceipts/   the Lean sources
   PromoteGate.lean       the gate, with the bypass-failure theorem
   Seats.lean             the four roles as typed positions
   Habitat.lean          the habitat, enumerated never composed
-  Readings.lean          the six readings, Fig 14's order
+  Readings.lean          the six readings, [Fig 14](#fig14)'s order
   Interpretation.lean    the two kinds of "same"
   CorridorBridge, RoundTrip, RouteDiff, FoldIns, NegActionsFace, CryptomaniaChain, SeamDonTag*
                          the later lane's modules
@@ -69,7 +69,7 @@ figures/        the canonical SVG figures and their PNG renders
 | `PromoteGate` | the promote gate, and the bypass-failure theorem proved rather than asserted |
 | `Seats` | the four roles as typed positions, with their exact absences |
 | `Habitat` | the habitat as an inductive enumeration, never composed |
-| `Readings` | the six readings in Fig 14's exact order, and the no-seventh rule |
+| `Readings` | the six readings in [Fig 14](#fig14)'s exact order, and the no-seventh rule |
 | `Interpretation` | the two kinds of "same", distinguished in both directions |
 | the probes | `SeatsProbe`, `HabitatProbe`, `InterpretationProbe`, the checks beside the semantic modules |
 | the later lane | `CorridorBridge`, `FoldIns`, `RoundTrip`, `RouteDiff`, `NegActionsFace`, `CryptomaniaChain`, `SeamDonTagM1` to `M3` |
@@ -114,6 +114,24 @@ Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The sem
 
 `figures/` holds the canonical SVG set (Figures 1 to 14 plus the Operators and Symbols tables) and the PNG renders. Read the figures as one set applied at once, not as independent tips: where two figures seem to strain, re-census the actors, the currency and the anchor before changing the reading. Cite a figure as `Fig N`. See `figures/README.md` for the full usage rules, and the canonical text at [the tether repository's figures page](https://github.com/IsaiahN/tether/blob/general-agent/figures/README.md).
 
+- <a name="fig1"></a>**Figure 1** - The Agent: How Structure Grows - [PNG](figures/Figure_1_The_Agent_REV3.png) | [SVG](figures/Figure_1_The_Agent_REV3.svg)
+- <a name="fig2"></a>**Figure 2** - The Ground - [PNG](figures/Figure_2_The_Ground_REV%20(1).png) | [SVG](figures/Figure_2_The_Ground_REV%20(1).svg)
+- <a name="fig3"></a>**Figure 3** - The Dependency Chain - [PNG](figures/Figure_3_Dependency_Chain_REV.png) | [SVG](figures/Figure_3_Dependency_Chain_REV.svg)
+- <a name="fig4"></a>**Figure 4** - The Membrane - [PNG](figures/Figure_4_The_Membrane.png) | [SVG](figures/Figure_4_The_Membrane.svg)
+- <a name="fig5"></a>**Figure 5** - The Mint Pipeline - [PNG](figures/Figure_5_The_Mint_Pipeline_REV.png) | [SVG](figures/Figure_5_The_Mint_Pipeline_REV.svg)
+- <a name="fig6"></a>**Figure 6** - Closure Reachability - [PNG](figures/Figure_6_Closure_Reachability_REV.png) | [SVG](figures/Figure_6_Closure_Reachability_REV.svg)
+- <a name="fig7"></a>**Figure 7** - The Room Chain - [PNG](figures/Figure_7_The_Room_Chain_REV.png) | [SVG](figures/Figure_7_The_Room_Chain_REV.svg)
+- <a name="fig8"></a>**Figure 8** - The Union Surplus - [PNG](figures/Figure_8_The_Union_Surplus.png) | [SVG](figures/Figure_8_The_Union_Surplus.svg)
+- <a name="fig9"></a>**Figure 9** - Leave, Arrive, Search - [PNG](figures/Figure_9_Leave_Arrive_Search.png) | [SVG](figures/Figure_9_Leave_Arrive_Search.svg)
+- <a name="fig10"></a>**Figure 10** - The Ground Maintainer - [PNG](figures/Figure_10_The_Ground_Maintainer.png) | [SVG](figures/Figure_10_The_Ground_Maintainer.svg)
+- <a name="fig11"></a>**Figure 11** - The Habitat - [PNG](figures/Figure_11_The_Habitat.png) | [SVG](figures/Figure_11_The_Habitat.svg)
+- <a name="fig12"></a>**Figure 12** - The Bond: How Composition Carries Meaning - [PNG](figures/Figure_12_The_Bond.png) | [SVG](figures/Figure_12_The_Bond.svg)
+- <a name="fig13"></a>**Figure 13** - The Minimum Viable Set: Six Terms, and What They Compose - [PNG](figures/Figure_13_The_Minimum_Viable_Set.png) | [SVG](figures/Figure_13_The_Minimum_Viable_Set.svg)
+- <a name="fig14"></a>**Figure 14** - The Readings and Projections (provisional) - [PNG](figures/Figure_14_The_Readings_Projections.png) | [SVG](figures/Figure_14_The_Readings_Projections.svg)
+- <a name="figop"></a>**Operators Table** - The Eight - [PNG](figures/Figure%20-%20Operators%20Table.png) | [SVG](figures/Figure%20-%20Operators%20Table.svg)
+- <a name="figsym"></a>**Symbols Table** - Symbols and Definitions - [PNG](figures/Figure%20-%20Symbols%20Table.png) | [SVG](figures/Figure%20-%20Symbols%20Table.svg)
+
+
 ## The papers
 
 - **This development:** *Every System, Every Level: The Tether's Barrier Theorem, Kernel-Verified*, v7: [10.5281/zenodo.25165171](https://doi.org/10.5281/zenodo.25165171) (the all-versions DOI [10.5281/zenodo.25133146](https://doi.org/10.5281/zenodo.25133146) resolves to the newest)
@@ -138,4 +156,4 @@ Note on scope: `TetherCore` and `Interpretation` depend only on Mathlib. The sem
 
 ## The boundary
 
-The certified part of this repository is the **structure**, and it is complete in the figures' own sense: no system functions without the six, none is built from the others, and everything else is a composition across the two kinds (Fig 13). The readings are graded readings with falsifiers, and the semantic layer's conventions are the author's decisions, recorded and fixed. What the kernel checks is that the statements follow from the definitions; what settles whether the definitions are the right ones is the ground, and the ground does not update.
+The certified part of this repository is the **structure**, and it is complete in the figures' own sense: no system functions without the six, none is built from the others, and everything else is a composition across the two kinds ([Fig 13](#fig13)). The readings are graded readings with falsifiers, and the semantic layer's conventions are the author's decisions, recorded and fixed. What the kernel checks is that the statements follow from the definitions; what settles whether the definitions are the right ones is the ground, and the ground does not update.
