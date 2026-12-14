@@ -2,8 +2,9 @@
 
 > "They are the compact statement of a recursive, domain-agnostic, self-consistent metatheory that functions as a barrier theorem and applies to all known systems and entities on every level (stratum)."
 
-- [The Tether Architecture](https://adventuresinml.substack.com/p/arrival-of-the-fittest-the-tether)
-- [How Intelligence Actually Works](https://adventuresinml.substack.com/p/how-intelligence-actually-works)
+- Paper: [Every System, Every Level: The Tether's Barrier Theorem, Kernel-Verified](https://zenodo.org/records/25165171)
+- Figures: [The Tether Architecture](https://adventuresinml.substack.com/p/arrival-of-the-fittest-the-tether)
+- Why it works: [How Intelligence Actually Works](https://adventuresinml.substack.com/p/how-intelligence-actually-works)
 
 **A disclaimer, stated plainly.** Calling this a "unified metatheory/general systems theory" is exactly the kind of claim that deserves suspicion & scrutiny, so here is the honest version. 
 **The Tether is a recursive, domain-agnostic, self-consistent description of how a system works.**
