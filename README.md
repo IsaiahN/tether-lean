@@ -136,18 +136,27 @@ The connection is one-way by design: the corridor (PvNP-Lean) runs *on* the Teth
 
 ## The writing
 
-- [Arrival of the Fittest: The Tether Architecture](https://adventuresinml.substack.com/p/arrival-of-the-fittest-the-tether)
-- [How Intelligence Actually Works](https://adventuresinml.substack.com/p/how-intelligence-actually-works)
-- [Decoding Tacit Knowledge: Why Context, Subtext, and Pretext Matter](https://adventuresinml.substack.com/p/decoding-tacit-knowledge-why-context)
-- [The Recursive Self-Improvement Trap](https://adventuresinml.substack.com/p/the-recursive-self-improvement-trap)
-- [How a Society of Agents Would Work](https://adventuresinml.substack.com/p/how-a-society-of-agents-would-work)
-- [The Library of Babel: Locating the Book of Books](https://adventuresinml.substack.com/p/the-library-of-babel-locating-the)
-- [They're Scanning Books When They Should Be Studying Nature](https://adventuresinml.substack.com/p/theyre-scanning-books-when-they-should)
-- [The Hard Problem is About Source](https://adventuresinml.substack.com/p/the-hard-problem-is-about-source)
-- [Arrangement: Some Assembly Required](https://adventuresinml.substack.com/p/arrangement-some-assembly-required)
-- [Redefining What "Taste" Really Means](https://adventuresinml.substack.com/p/redefining-what-taste-really-means)
-- [The Last Mile of Intelligence](https://adventuresinml.substack.com/p/the-last-mile-of-intelligence)
+The framework's narrative layer. *Arrival of the Fittest* and *How Intelligence Actually Works* are the two reference write-ups the figures and the kernel answer to. Everything else applies the Tether to a domain, and that is where the readings with grades and falsifiers live. None of these is certified here: the kernel certifies the structure, not the readings.
 
+**The framework (read these first)**
+
+- [Arrival of the Fittest: The Tether Architecture](https://adventuresinml.substack.com/p/arrival-of-the-fittest-the-tether): the figures, the eight-step loop, the six-term substrate; the thing `tether-lean` formalizes.
+- [How Intelligence Actually Works](https://adventuresinml.substack.com/p/how-intelligence-actually-works): projection and perception, provenance loss, the distinction and union horizons, libraries versus composers; the conceptual companion.
+
+**Applied readings (the framework run on a domain)**
+
+- [Decoding Tacit Knowledge: Why Context, Subtext, and Pretext Matter](https://adventuresinml.substack.com/p/decoding-tacit-knowledge-why-context): context, subtext and pretext; contact as the transfer channel; correction as subtext on the return trip (Figs 2, 4, 6, 8, 12).
+- [How a Society of Agents Would Work](https://adventuresinml.substack.com/p/how-a-society-of-agents-would-work): multi-agent under the Tether: methods versus recordings, room versus commons, the ground maintainer, coherent drift (Figs 2, 4, 10, 11, 13).
+- [The Recursive Self-Improvement Trap](https://adventuresinml.substack.com/p/the-recursive-self-improvement-trap): the origin story (Ouroboros, ARC, Ostrom) and the alignment argument, to tie to the ground and not to human preferences.
+- [The Last Mile of Intelligence](https://adventuresinml.substack.com/p/the-last-mile-of-intelligence): the Friday-game window versus the seed; Moravec's paradox as a sorting of context, subtext and pretext; world models as windows.
+- [They're Scanning Books When They Should Be Studying Nature](https://adventuresinml.substack.com/p/theyre-scanning-books-when-they-should): why a corpus is outputs and not a generator; sensory priors shape compression; the frontier is minting a new axis.
+- [The Hard Problem is About Source](https://adventuresinml.substack.com/p/the-hard-problem-is-about-source): Chalmers' zombie argument as stipulation; the spectrometer and metamerism case; the hard problem is determining the source.
+- [The Library of Babel: Locating the Book of Books](https://adventuresinml.substack.com/p/the-library-of-babel-locating-the): search, vocabulary bootstrapping, proximity; the composer and mint loop as a metaphor.
+
+**Adjacent**
+
+- [Arrangement: Some Assembly Required](https://adventuresinml.substack.com/p/arrangement-some-assembly-required): the arrangement thesis in full: intelligence as the ordering of a small core, the library as a parts bin rather than a lookup table, and the same act renamed in every trade (the cut, the plating, the composition, the structural edit, the playbook); the constructive half of the Taste piece.
+- [Redefining What "Taste" Really Means](https://adventuresinml.substack.com/p/redefining-what-taste-really-means): the word taken apart: a tracking relationship on three dials, none of them possessions, which is why the published title says "Means" and not "Is".
 ## The boundary
 
 The certified part of this repository is the **structure**, and it is complete in the figures' own sense: no system functions without the six, none is built from the others, and everything else is a composition across the two kinds ([Fig 13](#fig13)). The readings are graded readings with falsifiers, and the semantic layer's conventions are the author's decisions, recorded and fixed. What the kernel checks is that the statements follow from the definitions; what settles whether the definitions are the right ones is the ground, and the ground does not update.
