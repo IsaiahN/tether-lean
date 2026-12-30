@@ -1,47 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="2053" viewBox="0 0 2100 2053" font-family="Cambria, Georgia, Times New Roman, serif" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3ODEwYzJkYy02NDRjLTQxZDEtYWQ0MC05NGQyMmYyYjk4M2MAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCd9JN6v9PtuyQBqAiziRUcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozZmNjNGZkMS03NzYyLTQ1ZWMtOGNkNC1hZDA2MWJiNTRjZmRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNonVXLc5ptT/vJvjb9iCm3SAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWU2TRBSWHfaAQ2ScxAiZQ6N7+jwtIjWNEVVHVFro6C+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNDHpVYoJulPZ1yt6G2cBa8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCBDCUyF6Lkt4HMOEHE/VQttHsTSTY6YdmwPOY8ckNiczGRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBi0Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjc4MTBjMmRjLTY0NGMtNDFkMS1hZDQwLTk0ZDIyZjJiOTgzYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI1ZmU2NjM0LWNmYWYtNDBlOS1iMjdiLTBkM2QyMTYzODUzZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBZTZNEFJYd9oBDZJzECJlDo3v6PC0iNY0RVUdUWujoL6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgguIJdBoDccmuY7F+Kx0FhwBx2TzkfbFup3aElOchMVJWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggpwPzG2dmUaZaUP5XEmRp77mAubgcMFUx5hMST5MnWEx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOmVRtNP3K+7VgD9o9tlumgSAysaOV784YTXM+cuY1FdLvBjyPJxqoFuNyPm+QJmR9cYmCM6FK3cdPc/CEz8170=</c2pa:manifest></metadata><rect width="2100" height="2053" fill="#ffffff"/>
-<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3a3a3a"/></marker></defs>
-<text x="180" y="62" font-size="21" fill="#8a8a80" font-weight="600" letter-spacing="3.5">FIGURE 3</text>
-<text x="180" y="120" font-size="46" fill="#111111" font-weight="700">The Dependency Chain: Status Per Link</text>
-<text x="180" y="164" font-size="25" fill="#5f5f5f">Why a chain that is strong at the top and broken in the middle produces nothing at all.</text>
-<line x1="180" y1="196" x2="1920" y2="196" stroke="#111111" stroke-width="3"/>
-<rect x="470" y="320" width="1160" height="132" rx="16" fill="#fbeeea" stroke="#9c2b1f" stroke-width="3"/>
-<text x="1050" y="370" text-anchor="middle" font-size="30" fill="#1a1a1a" font-weight="600">1 &#183; perception</text>
-<text x="1050" y="412" text-anchor="middle" font-size="21" fill="#7a5049">the system can tell what is in front of it, and tell it apart from what was there before</text>
-<path d="M 1050 452 L 1050 506" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<rect x="470" y="538" width="1160" height="132" rx="16" fill="#fbeeea" stroke="#9c2b1f" stroke-width="3"/>
-<text x="1050" y="588" text-anchor="middle" font-size="30" fill="#1a1a1a" font-weight="600">2 &#183; vocabulary</text>
-<text x="1050" y="630" text-anchor="middle" font-size="21" fill="#7a5049">it has terms for what things afford: what can be moved, opened, joined, blocked</text>
-<text x="440" y="612" text-anchor="end" font-size="20" fill="#7a7a72">what the search can reach</text>
-<path d="M 1050 670 L 1050 724" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<rect x="470" y="756" width="1160" height="132" rx="16" fill="#fbeeea" stroke="#9c2b1f" stroke-width="3"/>
-<text x="1050" y="806" text-anchor="middle" font-size="30" fill="#1a1a1a" font-weight="600">3 &#183; the objective</text>
-<text x="1050" y="848" text-anchor="middle" font-size="21" fill="#7a5049">it can say what would count as progress here, in its own terms</text>
-<text x="440" y="830" text-anchor="end" font-size="20" fill="#7a7a72">what the search is for</text>
-<path d="M 1050 888 L 1050 942" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<rect x="470" y="974" width="1160" height="132" rx="16" fill="#f3f3f0" stroke="#b8b8b0" stroke-width="3" stroke-dasharray="9,7"/>
-<text x="1050" y="1024" text-anchor="middle" font-size="30" fill="#1a1a1a" font-weight="600">4 &#183; planning</text>
-<text x="1050" y="1066" text-anchor="middle" font-size="21" fill="#7a7a72">a route to that objective, chosen under incomplete information</text>
-<path d="M 1050 1106 L 1050 1160" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<rect x="470" y="1192" width="1160" height="132" rx="16" fill="#f3f3f0" stroke="#b8b8b0" stroke-width="3" stroke-dasharray="9,7"/>
-<text x="1050" y="1242" text-anchor="middle" font-size="30" fill="#1a1a1a" font-weight="600">5 &#183; learn and carry</text>
-<text x="1050" y="1284" text-anchor="middle" font-size="21" fill="#7a7a72">name what worked, verify it, and carry it to the next problem</text>
-<rect x="470" y="1414" width="34" height="24" rx="4" fill="#fbeeea" stroke="#9c2b1f" stroke-width="2.5"/>
-<text x="520" y="1435" font-size="22" fill="#5f5f5f">reached, so its state can be read</text>
-<rect x="900" y="1414" width="34" height="24" rx="4" fill="#f3f3f0" stroke="#b8b8b0" stroke-width="2.5" stroke-dasharray="5,4"/>
-<text x="950" y="1435" font-size="22" fill="#5f5f5f">not reached, so not assessable</text>
-<line x1="180" y1="1504" x2="1920" y2="1504" stroke="#dcdcdc" stroke-width="2"/>
-<text x="470" y="1483" font-size="21" fill="#8a8a80">The break is drawn between three and four as an illustration. Where a given chain stops is a reading, never a property of the chain.</text>
-<text x="180" y="1556" font-size="28" fill="#1a1a1a" font-weight="700">Optimising a link that already works cannot rescue one that does not.</text>
-<text x="180" y="1590" font-size="22" fill="#454545" font-weight="400">The chain is ordered by dependency, not by importance. Each link consumes what the one above produces, so effort spent above the break arrives at a step</text>
-<text x="180" y="1621" font-size="22" fill="#454545" font-weight="400">that cannot use it.</text>
-<text x="220" y="1657" font-size="23" fill="#2b2b2b" font-weight="400" font-style="italic">A step whose input never arrives cannot be diagnosed, only its predecessor can. Which is why a reading taken below the break is not a weak</text>
-<text x="220" y="1689" font-size="23" fill="#2b2b2b" font-weight="400" font-style="italic">reading. It is a reading of nothing.</text>
-<rect x="190" y="1638" width="4" height="61" rx="2" fill="#c8c8c8"/>
-<text x="180" y="1755" font-size="23" fill="#1a1a1a" font-weight="600">Why the middle link is where chains usually break.</text>
-<text x="180" y="1789" font-size="22" fill="#454545" font-weight="400">Perception has obvious failures and obvious tests. Planning has obvious failures and obvious tests. The link between them, having terms for what a</text>
-<text x="180" y="1820" font-size="22" fill="#454545" font-weight="400">situation offers and being able to say what would count as progress, has neither, so it attracts the least attention and the fewest instruments.</text>
-<text x="180" y="1854" font-size="22" fill="#1a1a1a" font-weight="600">A link with no instrument is not a link that works. It is a link nobody has looked at.</text>
-<text x="180" y="1920" font-size="23" fill="#1a1a1a" font-weight="600">What this figure is for.</text>
-<text x="180" y="1954" font-size="22" fill="#454545" font-weight="400">Before asking whether a system is good, ask which link it currently stops at, and whether the answer was measured or assumed. Most improvement effort in</text>
-<text x="180" y="1985" font-size="22" fill="#454545" font-weight="400">practice lands above the break, because that is where the measurements already exist.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e7c86"/><stop offset="1" stop-color="#ff6b6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="#fff9ef"/>
+  <circle cx="120" cy="50" r="230" fill="#0e7c86" opacity="0.10"/>
+  <rect y="1068" width="1920" height="12" fill="url(#bar)"/>
+
+  <text x="80" y="78" font-size="24" font-weight="bold" letter-spacing="6" fill="#0e7c86">FIGURE 3 | THE DEPENDENCY CHAIN</text>
+  <text x="80" y="160" font-size="72" font-weight="bold" fill="#4A3728">Find the break first</text>
+  <text x="80" y="210" font-size="29" fill="#44566e">A chain is only as strong as its first missing link. Each step consumes what the step above produces.</text>
+
+  <g text-anchor="middle">
+    <rect x="90" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
+    <rect x="90" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
+    <circle cx="244" cy="392" r="32" fill="#ff6b6b"/>
+    <text x="244" y="406" font-size="36" font-weight="bold" fill="#ffffff">1</text>
+    <text x="244" y="470" font-size="29" font-weight="bold" fill="#4A3728">Perception</text>
+    <text x="244" y="508" font-size="20" fill="#44566e">tells what is in front of it</text>
+    <text x="244" y="536" font-size="20" fill="#44566e">from what was there before</text>
+
+    <rect x="414" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
+    <rect x="414" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
+    <circle cx="568" cy="380" r="32" fill="#ff6b6b"/>
+    <text x="568" y="394" font-size="36" font-weight="bold" fill="#ffffff">2</text>
+    <text x="568" y="458" font-size="29" font-weight="bold" fill="#4A3728">Vocabulary</text>
+    <text x="568" y="494" font-size="20" fill="#44566e">terms for what things afford:</text>
+    <text x="568" y="520" font-size="20" fill="#44566e">movable, openable,</text>
+    <text x="568" y="546" font-size="20" fill="#44566e">joinable, blocked</text>
+
+    <rect x="738" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
+    <rect x="738" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
+    <circle cx="892" cy="392" r="32" fill="#ff6b6b"/>
+    <text x="892" y="406" font-size="36" font-weight="bold" fill="#ffffff">3</text>
+    <text x="892" y="470" font-size="29" font-weight="bold" fill="#4A3728">Objective</text>
+    <text x="892" y="508" font-size="20" fill="#44566e">states what counts as progress,</text>
+    <text x="892" y="536" font-size="20" fill="#44566e">in its own terms</text>
+
+    <rect x="1158" y="320" width="308" height="240" rx="20" fill="#f1e8d8" stroke="#8895a5" stroke-width="3" stroke-dasharray="12 9"/>
+    <circle cx="1312" cy="392" r="32" fill="none" stroke="#8895a5" stroke-width="4" stroke-dasharray="8 6"/>
+    <text x="1312" y="406" font-size="36" font-weight="bold" fill="#8895a5">4</text>
+    <text x="1312" y="470" font-size="29" font-weight="bold" fill="#5b6b7d">Planning</text>
+    <text x="1312" y="508" font-size="20" fill="#5b6b7d">a route to the objective,</text>
+    <text x="1312" y="536" font-size="20" fill="#5b6b7d">under incomplete information</text>
+
+    <rect x="1482" y="320" width="308" height="240" rx="20" fill="#f1e8d8" stroke="#8895a5" stroke-width="3" stroke-dasharray="12 9"/>
+    <circle cx="1636" cy="392" r="32" fill="none" stroke="#8895a5" stroke-width="4" stroke-dasharray="8 6"/>
+    <text x="1636" y="406" font-size="36" font-weight="bold" fill="#8895a5">5</text>
+    <text x="1636" y="470" font-size="29" font-weight="bold" fill="#5b6b7d">Learn and carry</text>
+    <text x="1636" y="508" font-size="20" fill="#5b6b7d">name what worked, verify it,</text>
+    <text x="1636" y="536" font-size="20" fill="#5b6b7d">carry it to the next problem</text>
+  </g>
+
+  <polygon points="1102,368 1118,404 1156,392 1132,424 1168,440 1130,448 1142,486 1102,460 1062,486 1074,448 1036,440 1072,424 1048,392 1086,404" fill="#ff6b6b" opacity="0.35"/>
+  <g stroke="#a33327" stroke-width="9" stroke-linecap="round">
+    <line x1="1082" y1="420" x2="1122" y2="460"/>
+    <line x1="1122" y1="420" x2="1082" y2="460"/>
+  </g>
+  <text x="1102" y="612" font-size="26" font-weight="bold" fill="#a33327" text-anchor="middle">input never arrives below here</text>
+  <text x="1102" y="648" font-size="21" fill="#44566e" text-anchor="middle">(break position is a reading, not a property of the chain)</text>
+
+  <rect x="90" y="612" width="30" height="22" rx="4" fill="#ffffff" stroke="#4A3728" stroke-width="3"/>
+  <text x="132" y="631" font-size="21" fill="#4A3728">reached: measurable</text>
+  <rect x="90" y="648" width="30" height="22" rx="4" fill="#f1e8d8" stroke="#8895a5" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="132" y="667" font-size="21" fill="#4A3728">not reached: unassessable</text>
+
+  <rect x="80" y="712" width="1760" height="268" rx="16" fill="#4A3728"/>
+  <text x="110" y="762" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Fix the first missing step before improving the later ones. Work above a break cannot rescue the break.</tspan></text>
+  <text x="110" y="806" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>A step that never receives its input cannot be tested. Find where the chain stops: measured or assumed, not guessed.</tspan></text>
+  <text x="110" y="850" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>If link k unreached, inputs to k+1..5 undefined; only a_{k-1} testable. Break locus is interpretive, not chain-intrinsic.</tspan></text>
+  <text x="110" y="894" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Vocabulary: affordances (Gibson 1979); core knowledge (Spelke and Kinzler 2007). Middle links lack instruments, so failures persist undetected.</tspan></text>
+  <text x="1840" y="1052" font-size="19" fill="#7e93ad" text-anchor="end">3 / 14</text>
+  <text x="1840" y="52" font-size="16" fill="#4A3728" text-anchor="end" letter-spacing="2">tether v4</text>
 </svg>

@@ -1,49 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1635" viewBox="0 0 2000 1635" font-family="Cambria, Georgia, Times New Roman, serif"><rect width="2000" height="1635" fill="#ffffff"/>
-<text x="180" y="62" font-size="21" fill="#8a8a80" font-weight="600" letter-spacing="3.5">FIGURE 1</text>
-<text x="180" y="120" font-size="46" fill="#111111" font-weight="700">The Agent: How Structure Grows</text>
-<text x="180" y="164" font-size="25" fill="#5f5f5f">Everything here either produces a residual or consumes the library.</text>
-<line x1="180" y1="196" x2="1820" y2="196" stroke="#111111" stroke-width="3"/>
-<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3a3a3a"/></marker></defs>
-<rect x="600" y="270" width="800" height="110" rx="14" fill="#eceafa" stroke="#5b5bd6" stroke-width="3"/>
-<text x="1000" y="318" text-anchor="middle" font-size="29" fill="#3a3a9e" font-weight="600">&#915;: typed DSL + library</text>
-<text x="1000" y="356" text-anchor="middle" font-size="21" fill="#5b5bd6">holds structure</text>
-<rect x="120" y="390" width="420" height="110" rx="14" fill="#e2f2ec" stroke="#0f6b4a" stroke-width="3"/>
-<text x="330" y="438" text-anchor="middle" font-size="29" fill="#0f6b4a" font-weight="600">ground: RLVR</text>
-<text x="330" y="476" text-anchor="middle" font-size="21" fill="#0f6b4a">the only metric</text>
-<rect x="600" y="420" width="800" height="140" rx="14" fill="#f0f0ec" stroke="#8a8a80" stroke-width="3"/>
-<text x="1000" y="468" text-anchor="middle" font-size="29" fill="#1a1a1a" font-weight="600">per-step loop (POMDP)</text>
-<text x="1000" y="506" text-anchor="middle" font-size="21" fill="#5f5f5f">perceive &#183; plan &#183; act &#183; predict</text>
-<text x="1000" y="538" text-anchor="middle" font-size="21" fill="#5f5f5f">one bet per object slot, every action</text>
-<rect x="600" y="600" width="800" height="150" rx="14" fill="#fbeeea" stroke="#9c2b1f" stroke-width="3"/>
-<text x="1000" y="648" text-anchor="middle" font-size="29" fill="#9c2b1f" font-weight="600">residual R indexed by object slot</text>
-<text x="1000" y="686" text-anchor="middle" font-size="21" fill="#9c2b1f">transition &#183; reward &#183; bracket</text>
-<text x="1000" y="718" text-anchor="middle" font-size="21" fill="#9c2b1f">a global R near zero with one live slot residual is a legal state</text>
-<rect x="600" y="790" width="800" height="120" rx="14" fill="#f0f0ec" stroke="#8a8a80" stroke-width="3"/>
-<text x="1000" y="838" text-anchor="middle" font-size="29" fill="#1a1a1a" font-weight="600">boundary diff</text>
-<text x="1000" y="876" text-anchor="middle" font-size="21" fill="#5f5f5f">where to look: broken vs novel</text>
-<rect x="600" y="950" width="800" height="150" rx="14" fill="#fbeeea" stroke="#9c2b1f" stroke-width="3"/>
-<text x="1000" y="998" text-anchor="middle" font-size="29" fill="#9c2b1f" font-weight="600">mint &#966; if the description length pays</text>
-<text x="1000" y="1036" text-anchor="middle" font-size="21" fill="#9c2b1f">guards: support &#183; reach &#183; novel</text>
-<text x="1000" y="1068" text-anchor="middle" font-size="21" fill="#9c2b1f">support evaluated per slot</text>
-<path d="M 1000 382 L 1000 415" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<path d="M 1000 562 L 1000 595" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<path d="M 1000 752 L 1000 785" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<path d="M 1000 912 L 1000 945" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<path d="M 545 445 L 595 445" stroke="#3a3a3a" stroke-width="3.5" marker-end="url(#ar)"/>
-<path d="M 1405 1025 L 1560 1025 L 1560 325 L 1408 325" stroke="#3a3a3a" stroke-width="3.5" fill="none" marker-end="url(#ar)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0e7c86"/>
+    </marker>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e7c86"/><stop offset="1" stop-color="#ff6b6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="#fff9ef"/>
+  <circle cx="1820" cy="40" r="230" fill="#0e7c86" opacity="0.10"/>
+  <circle cx="60" cy="1020" r="190" fill="#ff6b6b" opacity="0.10"/>
+  <rect y="1068" width="1920" height="12" fill="url(#bar)"/>
 
-<line x1="180" y1="1160" x2="1820" y2="1160" stroke="#dcdcdc" stroke-width="2"/>
-<text x="180" y="1212" font-size="28" fill="#1a1a1a" font-weight="700">The residual is indexed by object slot, not aggregated.</text>
-<text x="180" y="1246" font-size="22" fill="#454545" font-weight="400">Support is satisfied when some slot carries positive mass, so a global residual near zero with one live slot is a legal state and not an inert</text>
-<text x="180" y="1277" font-size="22" fill="#454545" font-weight="400">one.</text>
-<text x="180" y="1311" font-size="22" fill="#1a1a1a" font-weight="600">Aggregating across slots is how a live signal disappears into an average.</text>
-<text x="180" y="1377" font-size="23" fill="#1a1a1a" font-weight="600">The ground enters as the only metric.</text>
-<text x="180" y="1411" font-size="22" fill="#454545" font-weight="400">Everything else either produces a residual or consumes the library. These do not count:</text>
-<text x="224" y="1445" font-size="22" fill="#454545" font-weight="400">coverage, and compression achieved</text>
-<circle cx="200" cy="1438" r="4.5" fill="#8a8a80"/>
-<text x="224" y="1479" font-size="22" fill="#454545" font-weight="400">predicates minted, and credibility accrued</text>
-<circle cx="200" cy="1472" r="4.5" fill="#8a8a80"/>
-<text x="180" y="1513" font-size="22" fill="#454545" font-weight="400">They are frame-internal. A frame cannot score itself with a quantity it also produces.</text>
-<text x="180" y="1567" font-size="19" fill="#8a8a80" font-weight="400">The gap is measured per object, not per step. A system that averages across objects has thrown away the only signal that says where to look.</text>
+  <text x="120" y="82" font-size="24" font-weight="bold" letter-spacing="6" fill="#0e7c86">FIGURE 1 | THE AGENT LOOP</text>
+  <text x="120" y="156" font-size="60" font-weight="bold" fill="#4A3728">New parts are added only when they pay</text>
+  <text x="120" y="206" font-size="29" fill="#44566e">Per-object prediction errors drive the loop; the library grows only when total description length falls.</text>
 
+  <!-- cycle arrows (pentagon chords on a 500x300 ellipse, ratio ~phi) -->
+  <g stroke="#0e7c86" stroke-width="6" fill="none">
+    <line x1="1122" y1="312" x2="1282" y2="410" marker-end="url(#arr)"/>
+    <line x1="1396" y1="548" x2="1312" y2="764" marker-end="url(#arr)"/>
+    <line x1="1152" y1="832" x2="978" y2="832" marker-end="url(#arr)"/>
+    <line x1="596" y1="776" x2="538" y2="600" marker-end="url(#arr)"/>
+    <line x1="648" y1="456" x2="796" y2="350" marker-end="url(#arr)"/>
+  </g>
+  <text x="786" y="406" font-size="20" fill="#44566e">joins the library: building gets</text>
+  <text x="786" y="432" font-size="20" fill="#44566e">cheaper, finding does not</text>
+  <text x="490" y="420" font-size="20" fill="#44566e" text-anchor="middle">residual r_i, never aggregated</text>
+  <text x="120" y="672" font-size="20" font-weight="bold" fill="#a33327">The sought shape must itself be a term;</text>
+  <text x="120" y="700" font-size="20" fill="#44566e">as a preference it accrues no residual.</text>
+
+  <!-- centre hub at the canvas centre (960, 580) -->
+  <circle cx="960" cy="580" r="118" fill="#0e7c86" stroke="#4A3728" stroke-width="6"/>
+  <path d="M902 572 l36 36 l74 -80" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="960" y="648" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">OUTSIDE CHECK</text>
+  <text x="960" y="672" font-size="18" fill="#cdeef0" text-anchor="middle">measured outcome</text>
+
+  <!-- nodes on the ellipse: Library top, Act right, Error lower-right, Sort lower-left, Add left -->
+  <g text-anchor="middle">
+    <rect x="810" y="228" width="300" height="104" rx="18" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
+    <rect x="810" y="228" width="300" height="16" rx="8" fill="#0E7C86"/>
+    <circle cx="1110" cy="228" r="19" fill="#0E7C86"/>
+    <path d="M1098 218 v20 M1110 210 v28 M1122 218 v20" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    <text x="960" y="290" font-size="29" font-weight="bold" fill="#4A3728">Library</text>
+    <text x="960" y="320" font-size="18" fill="#44566e">typed programs (DSL)</text>
+
+    <rect x="1265" y="435" width="300" height="104" rx="18" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
+    <rect x="1265" y="435" width="300" height="16" rx="8" fill="#555555"/>
+    <circle cx="1565" cy="435" r="19" fill="#555555"/>
+    <path d="M1549 435 q16 -13 32 0 q-16 13 -32 0" fill="none" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="1565" cy="435" r="5" fill="#ffffff"/>
+    <text x="1415" y="497" font-size="29" font-weight="bold" fill="#4A3728">Act and observe</text>
+    <text x="1415" y="527" font-size="18" fill="#44566e">perceive · plan · act · predict</text>
+
+    <rect x="1104" y="771" width="300" height="104" rx="18" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
+    <rect x="1104" y="771" width="300" height="16" rx="8" fill="#ff6b6b"/>
+    <circle cx="1404" cy="771" r="19" fill="#fff9ef" stroke="#ff6b6b" stroke-width="5"/>
+    <circle cx="1404" cy="771" r="9" fill="none" stroke="#ff6b6b" stroke-width="4"/>
+    <circle cx="1404" cy="771" r="3.5" fill="#4A3728"/>
+    <text x="1254" y="833" font-size="29" font-weight="bold" fill="#4A3728">Prediction error</text>
+    <text x="1254" y="863" font-size="18" fill="#44566e">expected vs observed</text>
+
+    <rect x="516" y="771" width="300" height="104" rx="18" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
+    <rect x="516" y="771" width="300" height="16" rx="8" fill="#555555"/>
+    <circle cx="816" cy="771" r="19" fill="#555555"/>
+    <polygon points="804,762 828,762 820,780 812,780" fill="#ffffff"/>
+    <text x="666" y="833" font-size="29" font-weight="bold" fill="#4A3728">Sort the error</text>
+    <text x="666" y="863" font-size="18" fill="#44566e">broken, new, or refuted?</text>
+
+    <rect x="355" y="435" width="300" height="104" rx="18" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
+    <rect x="355" y="435" width="300" height="16" rx="8" fill="#ff6b6b"/>
+    <circle cx="655" cy="435" r="19" fill="#ff6b6b"/>
+    <path d="M655 423 v24 M643 435 h24" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <text x="505" y="497" font-size="29" font-weight="bold" fill="#4A3728">Add a new part</text>
+    <text x="505" y="527" font-size="18" fill="#44566e">only if description length falls</text>
+  </g>
+
+  <rect x="120" y="896" width="1680" height="148" rx="16" fill="#4A3728"/>
+  <text x="150" y="936" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Keep each thing's error separate, or one bad thing hides in the average.</tspan></text>
+  <text x="150" y="968" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Only add a new part if it is useful, reachable, new, and makes the whole story shorter.</tspan></text>
+  <text x="150" y="1000" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>r_i per slot s, unaggregated; ROUTE sorts transferred/novel/broken/refuted. Internal quantities (coverage, compression) are not evidence.</tspan></text>
+  <text x="150" y="1032" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Admission iff support × reachability × novelty, and |f| + left(R,f) below |R| (MDL); sought shape bound as term, not preference.</tspan></text>
+  <text x="1800" y="1062" font-size="19" fill="#7e93ad" text-anchor="end">1 / 14</text>
+  <text x="1840" y="52" font-size="16" fill="#4A3728" text-anchor="end" letter-spacing="2">tether v4</text>
 </svg>
