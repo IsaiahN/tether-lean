@@ -92,6 +92,8 @@ figures/        the canonical SVG figures and their PNG renders
 
 `figures/` holds the canonical SVG set (Figures 1 to 14 plus the Operators and Symbols tables) and the PNG renders. Read the figures as one set applied at once, not as independent tips: where two figures seem to strain, re-census the actors, the currency and the anchor before changing the reading. Cite a figure as `Fig N`. See `figures/README.md` for the full usage rules, and the canonical text at [the tether repository's figures page](https://github.com/IsaiahN/tether/blob/general-agent/figures/README.md).
 
+The figures come in two layers. The V4 slides in this folder are the presentation layer: a compressed, plain-first visual summary of the rules. The original long texts they were drawn from are the archival layer, kept verbatim in [`figures/FIGURES_TEXT_ARCHIVE_pre-V4.md`](figures/FIGURES_TEXT_ARCHIVE_pre-V4.md) (source commit `9d5e269d` in the tether repository), so nothing depends on git history alone. All 132 named rules from the archive are present in the slides (coverage audit in the tether repository); the compression is in examples, proofs-in-prose and citations, not in the rules. Where a slide and the archive disagree on a rule, the archive and the code outrank the slide.
+
 - <a name="fig1"></a>**Figure 1** - The Agent: How Structure Grows - [PNG](figures/Figure_1_The_Agent_REV3.png) | [SVG](figures/Figure_1_The_Agent_REV3.svg)
 - <a name="fig2"></a>**Figure 2** - The Ground - [PNG](figures/Figure_2_The_Ground_REV%20(1).png) | [SVG](figures/Figure_2_The_Ground_REV%20(1).svg)
 - <a name="fig3"></a>**Figure 3** - The Dependency Chain - [PNG](figures/Figure_3_Dependency_Chain_REV.png) | [SVG](figures/Figure_3_Dependency_Chain_REV.svg)
@@ -122,17 +124,14 @@ figures/        the canonical SVG figures and their PNG renders
 - **The corridor's technical lineage:** [10.5281/zenodo.25021289](https://doi.org/10.5281/zenodo.25021289)
 - **The programme synthesis:** [10.5281/zenodo.25088894](https://doi.org/10.5281/zenodo.25088894)
 - **The Puncture Clause:** [10.5281/zenodo.25106953](https://doi.org/10.5281/zenodo.25106953)
-- **The record:** [github.com/IsaiahN/PvNP-Lean](https://github.com/IsaiahN/PvNP-Lean)
-
 ## The related repositories
 
 - [**tether**](https://github.com/IsaiahN/tether): the framework's home. The figures, the docs and the architecture the whole line rests on. Its figures are the authority this repository answers to.
-- [**PvNP-Lean**](https://github.com/IsaiahN/PvNP-Lean): the record. Where the Tether is applied, the corridor is measured, and every claim is either kernel-paid or priced with its falsifier named. The ledger and the published papers live there.
 - [**watson-gpt**](https://github.com/IsaiahN/watson-gpt): WATSON, the engine that applies the framework. It settles questions with the Tether figures first and the world second, and it is the working face of the loop this repository formalizes.
 - [**pathfinder**](https://github.com/IsaiahN/pathfinder): the human-validation benchmark for the metatheory. It ran WATSON across a large question set with a human-verification layer, which is how the framework's readings get tested at scale rather than one at a time.
 - [**tether-lean**](https://github.com/IsaiahN/tether-lean): this repository. The kernel-checked core of the framework itself, kept apart from any application, so that a theorem about the Tether is never confused with a theorem about something built on it.
 
-The connection is one-way by design: the corridor (PvNP-Lean) runs *on* the Tether, and a theorem about an application is not a theorem about the framework, so this repository borrows nothing from the record's receipts.
+The connection is one-way by design: applications run *on* the Tether, and a theorem about an application is not a theorem about the framework, so this repository borrows nothing from any application's receipts.
 
 ## The writing
 
