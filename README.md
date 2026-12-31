@@ -94,22 +94,22 @@ figures/        the canonical SVG figures and their PNG renders
 
 The figures come in two layers. The V4 slides in this folder are the presentation layer: a compressed, plain-first visual summary of the rules. The original long texts they were drawn from are the archival layer, kept verbatim in [`figures/FIGURES_TEXT_ARCHIVE_pre-V4.md`](figures/FIGURES_TEXT_ARCHIVE_pre-V4.md) (source commit `9d5e269d` in the tether repository), so nothing depends on git history alone. All 132 named rules from the archive are present in the slides (coverage audit in the tether repository); the compression is in examples, proofs-in-prose and citations, not in the rules. Where a slide and the archive disagree on a rule, the archive and the code outrank the slide. A human-readable companion restating the same rules in plain words, with blog-post concepts underscored at their figures, lives in the tether repository at `figures/FIGURES_TEXT_HUMAN_READABLE.md`; the technical text there remains canonical and this repository adds no rules of its own in that layer.
 
-- <a name="fig1"></a>**Figure 1** - The Agent: How Structure Grows - [PNG](figures/Figure_1_The_Agent_REV3.png) | [SVG](figures/Figure_1_The_Agent_REV3.svg)
-- <a name="fig2"></a>**Figure 2** - The Ground - [PNG](figures/Figure_2_The_Ground_REV%20(1).png) | [SVG](figures/Figure_2_The_Ground_REV%20(1).svg)
-- <a name="fig3"></a>**Figure 3** - The Dependency Chain - [PNG](figures/Figure_3_Dependency_Chain_REV.png) | [SVG](figures/Figure_3_Dependency_Chain_REV.svg)
-- <a name="fig4"></a>**Figure 4** - The Membrane - [PNG](figures/Figure_4_The_Membrane.png) | [SVG](figures/Figure_4_The_Membrane.svg)
-- <a name="fig5"></a>**Figure 5** - The Mint Pipeline - [PNG](figures/Figure_5_The_Mint_Pipeline_REV.png) | [SVG](figures/Figure_5_The_Mint_Pipeline_REV.svg)
-- <a name="fig6"></a>**Figure 6** - Closure Reachability - [PNG](figures/Figure_6_Closure_Reachability_REV.png) | [SVG](figures/Figure_6_Closure_Reachability_REV.svg)
-- <a name="fig7"></a>**Figure 7** - The Room Chain - [PNG](figures/Figure_7_The_Room_Chain_REV.png) | [SVG](figures/Figure_7_The_Room_Chain_REV.svg)
-- <a name="fig8"></a>**Figure 8** - The Union Surplus - [PNG](figures/Figure_8_The_Union_Surplus.png) | [SVG](figures/Figure_8_The_Union_Surplus.svg)
-- <a name="fig9"></a>**Figure 9** - Leave, Arrive, Search - [PNG](figures/Figure_9_Leave_Arrive_Search.png) | [SVG](figures/Figure_9_Leave_Arrive_Search.svg)
-- <a name="fig10"></a>**Figure 10** - The Ground Maintainer - [PNG](figures/Figure_10_The_Ground_Maintainer.png) | [SVG](figures/Figure_10_The_Ground_Maintainer.svg)
-- <a name="fig11"></a>**Figure 11** - The Habitat - [PNG](figures/Figure_11_The_Habitat.png) | [SVG](figures/Figure_11_The_Habitat.svg)
-- <a name="fig12"></a>**Figure 12** - The Bond: How Composition Carries Meaning - [PNG](figures/Figure_12_The_Bond.png) | [SVG](figures/Figure_12_The_Bond.svg)
-- <a name="fig13"></a>**Figure 13** - The Minimum Viable Set: Six Terms, and What They Compose - [PNG](figures/Figure_13_The_Minimum_Viable_Set.png) | [SVG](figures/Figure_13_The_Minimum_Viable_Set.svg)
-- <a name="fig14"></a>**Figure 14** - The Readings and Projections (provisional) - [PNG](figures/Figure_14_The_Readings_Projections.png) | [SVG](figures/Figure_14_The_Readings_Projections.svg)
-- <a name="figop"></a>**Operators Table** - The Eight - [PNG](figures/Figure%20-%20Operators%20Table.png) | [SVG](figures/Figure%20-%20Operators%20Table.svg)
-- <a name="figsym"></a>**Symbols Table** - Symbols and Definitions - [PNG](figures/Figure%20-%20Symbols%20Table.png) | [SVG](figures/Figure%20-%20Symbols%20Table.svg)
+- <a name="fig1"></a>**Figure 1** - The Agent: How Structure Grows - [PNG](figures/png/Figure_01_The_Agent_Loop.png) | [SVG](figures/svg/Figure_01_The_Agent_Loop.svg)
+- <a name="fig2"></a>**Figure 2** - The Ground - [PNG](figures/png/Figure_02_The_Ground.png) | [SVG](figures/svg/Figure_02_The_Ground.svg)
+- <a name="fig3"></a>**Figure 3** - The Dependency Chain - [PNG](figures/png/Figure_03_The_Dependency_Chain.png) | [SVG](figures/svg/Figure_03_The_Dependency_Chain.svg)
+- <a name="fig4"></a>**Figure 4** - The Membrane - [PNG](figures/png/Figure_04_The_Membrane.png) | [SVG](figures/svg/Figure_04_The_Membrane.svg)
+- <a name="fig5"></a>**Figure 5** - The Mint Pipeline - [PNG](figures/png/Figure_05_The_Mint_Pipeline.png) | [SVG](figures/svg/Figure_05_The_Mint_Pipeline.svg)
+- <a name="fig6"></a>**Figure 6** - Closure Reachability - [PNG](figures/png/Figure_06_Closure_and_Reachability.png) | [SVG](figures/svg/Figure_06_Closure_and_Reachability.svg)
+- <a name="fig7"></a>**Figure 7** - The Room Chain - [PNG](figures/png/Figure_07_The_Room_Chain.png) | [SVG](figures/svg/Figure_07_The_Room_Chain.svg)
+- <a name="fig8"></a>**Figure 8** - The Union Surplus - [PNG](figures/png/Figure_08_The_Union_Surplus.png) | [SVG](figures/svg/Figure_08_The_Union_Surplus.svg)
+- <a name="fig9"></a>**Figure 9** - Leave, Arrive, Search - [PNG](figures/png/Figure_09_When_Composition_Stops_Working.png) | [SVG](figures/svg/Figure_09_When_Composition_Stops_Working.svg)
+- <a name="fig10"></a>**Figure 10** - The Ground Maintainer - [PNG](figures/png/Figure_10_The_Ground_Maintainer.png) | [SVG](figures/svg/Figure_10_The_Ground_Maintainer.svg)
+- <a name="fig11"></a>**Figure 11** - The Habitat - [PNG](figures/png/Figure_11_The_Habitat.png) | [SVG](figures/svg/Figure_11_The_Habitat.svg)
+- <a name="fig12"></a>**Figure 12** - The Bond: How Composition Carries Meaning - [PNG](figures/png/Figure_12_The_Bond.png) | [SVG](figures/svg/Figure_12_The_Bond.svg)
+- <a name="fig13"></a>**Figure 13** - The Minimum Viable Set: Six Terms, and What They Compose - [PNG](figures/png/Figure_13_The_Minimum_Viable_Set.png) | [SVG](figures/svg/Figure_13_The_Minimum_Viable_Set.svg)
+- <a name="fig14"></a>**Figure 14** - The Readings and Projections (provisional) - [PNG](figures/png/Figure_14_The_Six_Readings.png) | [SVG](figures/svg/Figure_14_The_Six_Readings.svg)
+- <a name="figop"></a>**Operators Table** - The Eight - [PNG](figures/png/Figure_15_Operators_Table.png) | [SVG](figures/svg/Figure_15_Operators_Table.svg)
+- <a name="figsym"></a>**Symbols Table** - Symbols and Definitions - [PNG](figures/png/Figure_16_Symbols_Table.png) | [SVG](figures/svg/Figure_16_Symbols_Table.svg)
 
 
 ## The goals
